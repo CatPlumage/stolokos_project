@@ -21,7 +21,11 @@ class LoginWindow(QtWidgets.QMainWindow):
         if not login or not password:
             QtWidgets.QMessageBox.warning(self, "Предупреждение", "Введите логин и пароль для входа в систему")
             return
-        user = get_user_by_login(login)
+        try:
+            user = get_user_by_login(login)
+        except Exception as e:
+            QtWidgets.QMessageBox.critical(self, "Ошибка подключения к БД", f"Не удалось подключиться к БД. Проверьте файл .env (образец в .env.example).\n\nДетали: {e}")
+            return
         if user is None:
             QtWidgets.QMessageBox.warning(self, "Предупреждение", "Пользователь не найден")
             return
