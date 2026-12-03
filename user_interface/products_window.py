@@ -64,7 +64,7 @@ class ProductsWindow(QtWidgets.QMainWindow):
         self.load_products()
         
         # Устанавливаем заголовок окна
-        self.setWindowTitle("Каталог товаров")
+        self.setWindowTitle("Каталог товаров — Stolokos")
         
         # Инициализируем состояние кнопки удаления
         self.update_buttons_state()
