@@ -29,3 +29,7 @@
 
 ## Автор
 Сидорова З. В., группа ПКС-44
+
+## База данных и ER-диаграмма
+ER-диаграмма базы данных `stolokos_db` находится в файле `interactive-documentation/images/db-schema.png`.
+Основные таблицы: `roles`, `users`, `categories`, `manufacturers`, `suppliers`, `products`, `order_statuses`, `pickup_points`, `orders`, `order_details`.
