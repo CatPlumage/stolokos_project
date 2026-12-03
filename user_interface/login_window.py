@@ -19,7 +19,7 @@ class LoginWindow(QtWidgets.QMainWindow):
         login = self.ui.input_login.text().strip()
         password = self.ui.input_password.text().strip()
         if not login or not password:
-            QtWidgets.QMessageBox.warning(self, "Предупреждение", "Введите логин и пароль")
+            QtWidgets.QMessageBox.warning(self, "Предупреждение", "Введите логин и пароль для входа в систему")
             return
         user = get_user_by_login(login)
         if user is None:
